@@ -1,0 +1,6 @@
+names:
+  0: fruta_fresca
+  1: fruta_podre
+path: C:\Users\zezon\OneDrive\Documentos\Yolo-Treinamento\dados
+train: treino/images
+val: validacao/images
